@@ -34,11 +34,6 @@ function loadConfig() {
     return cfg;
   }
   const cfg = JSON.parse(fs.readFileSync(CONFIG_FILE, 'utf8'));
-  // Backward compatibility with older config key names.
-  if (!cfg.aiToken && cfg.claudeToken) cfg.aiToken = cfg.claudeToken;
-  if (cfg.aiJournalAccess === undefined && cfg.claudeJournalAccess !== undefined) {
-    cfg.aiJournalAccess = cfg.claudeJournalAccess;
-  }
   if (cfg.port === undefined) cfg.port = 8787;
   if (!cfg.host) cfg.host = '127.0.0.1';
   return cfg;

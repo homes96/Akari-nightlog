@@ -15,9 +15,8 @@
    Usage (macOS/Linux):
      export NIGHTLOG_SERVER=http://127.0.0.1:8787
      export NIGHTLOG_AI_TOKEN=<AI token from the server's first run> */
-// Older environment variable names still work as a fallback.
-const base = (process.env.NIGHTLOG_SERVER || process.env.JCT_SERVER || 'http://127.0.0.1:8787').replace(/\/$/, '');
-const token = process.env.NIGHTLOG_AI_TOKEN || process.env.JCT_CLAUDE_TOKEN;
+const base = (process.env.NIGHTLOG_SERVER || 'http://127.0.0.1:8787').replace(/\/$/, '');
+const token = process.env.NIGHTLOG_AI_TOKEN;
 if (!token) { console.error('Set NIGHTLOG_AI_TOKEN first (the AI token, never the owner token).'); process.exit(1); }
 
 async function call(method, pathName, body) {
