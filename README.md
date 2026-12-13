@@ -16,3 +16,7 @@ Go to the latest release and download Akari-Nightlog-Setup-1.4.0.exe. Windows ma
 - Free-writing journal with search
 - Works fully offline, data stays on your computer
 - Automatic updates
+
+## Sync (optional)
+
+Nightlog works fully offline, and your data stays on your computer. The Sync tab is optional and only for advanced users who run their own sync server — most users can ignore it. A failed sync never deletes your local data.
