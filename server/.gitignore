@@ -1,0 +1,4 @@
+# Generated on first run — contains your private tokens. Never commit these.
+config.json
+data.json
+conflict-*.json
