@@ -1,0 +1,26 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for Akari: Nightlog, a Windows desktop journal, calendar, and task app.">
+  <title>Privacy Policy — Akari: Nightlog</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.65 system-ui, sans-serif; }
+    body { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin-bottom: .35rem; }
+    h2 { margin-top: 2rem; }
+    .meta { color: #687078; }
+    a { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    {% capture policy %}{% include_relative PRIVACY.md %}{% endcapture %}
+    {{ policy | markdownify }}
+  </main>
+</body>
+</html>
