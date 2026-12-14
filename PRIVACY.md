@@ -16,9 +16,9 @@ The app does not encrypt these files itself. Anyone with access to your Windows 
 
 ## Optional self-hosted sync
 
-Sync is not available until you enter a server address and owner token. You can sync manually or enable auto-sync when data is saved. When sync runs, the app sends your app data—including journal entries, events, tasks, templates, and settings—to the server address you configured.
+Sync is not available until you enter a server address and owner token. After setup, you can sync manually. Auto-sync is on by default and sends updates when you save; you can turn it off in Sync settings. When sync runs, the app sends your app data—including journal entries, events, tasks, templates, and settings—to the server address you configured.
 
-Akari does not operate a hosted sync service and does not receive your synced data. The sync server stores the data in a JSON file on the computer where you run it. The bundled server listens on the local computer by default and does not provide transport encryption itself. If you make it reachable from other devices, you are responsible for securing the server and connection; do not expose it directly to the public internet.
+Akari does not operate a hosted sync service and does not receive your synced data. The bundled server stores journal entries, events, tasks, and settings in a JSON file on the computer where you run it; its current data format does not preserve local templates. The bundled server listens on the local computer by default and does not provide transport encryption itself. If you make it reachable from other devices, you are responsible for securing the server and connection; do not expose it directly to the public internet.
 
 ## Optional AI assistant access through your sync server
 
