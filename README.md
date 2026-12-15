@@ -2,11 +2,13 @@
 
 A neon-noir journal, calendar and tasks app for Windows.
 
-Built by Karlo with AI assistance.
+Designed and directed by Karlo, built with AI assistance. Part of the Akari Moonlight Studio app family.
 
 ## Download
 
-Go to the latest release and download Akari-Nightlog-Setup-1.4.0.exe. Windows may show a SmartScreen warning because the app is unsigned: click More info, then Run anyway.
+Get the newest version from the [latest release](https://github.com/homes96/Akari-nightlog/releases/latest) and download the `Akari-Nightlog-Setup` installer (.exe) listed there. Windows may show a SmartScreen warning because the app is unsigned: click More info, then Run anyway.
+
+A free Microsoft Store edition (Akari Nightlog Demo) is in certification and will be linked here once it is published.
 
 ## Features
 
