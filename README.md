@@ -40,3 +40,7 @@ To set it up, open the Sync tab and enter your server address and a private toke
 ## AI connection (optional)
 
 Nightlog can optionally connect to an AI assistant through your own sync server. The assistant can list and add tasks and calendar events for you. Journal access is off by default and only turns on if you enable it on your server, so your journal stays private. The AI uses its own separate key, which you can revoke at any time without affecting your own access.
+
+## License
+
+Akari: Nightlog is source-available under the [Akari Source-Available License](LICENSE): free for personal and noncommercial use, with commercial sale and distribution reserved to Karlo Salcedo / Akari Moonlight Studio. See [LICENSE](LICENSE) for the full terms.

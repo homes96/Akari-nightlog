@@ -1,0 +1,135 @@
+# Akari Source-Available License
+
+Copyright © 2026 Karlo Salcedo / Akari Moonlight Studio. All rights reserved
+except as granted below.
+
+---
+
+## Plain English summary (not a substitute for the license text below)
+
+- **Free to use** for personal and noncommercial purposes.
+- **You can view, modify, and share** the code and your modifications —
+  noncommercially, and with credit.
+- **Only Karlo Salcedo / Akari Moonlight Studio may sell** this software or
+  distribute it commercially. Nobody else may charge money for it, sell
+  copies, sell modified versions, or use it as part of a paid product or
+  service without written permission.
+- **No trademark use.** "Akari," "Akari Moonlight Studio," app names, and
+  logos belong to Karlo / Akari Moonlight Studio. Using the code does not
+  give you rights to the names or branding.
+- **No warranty.** The software is provided "as is." Use it at your own risk.
+- **Contributions** you submit can be used by Karlo / Akari Moonlight Studio
+  in the project, including in commercial versions.
+
+This is a *source-available* license, not an open-source license (such as
+MIT or Apache 2.0). Open-source licenses allow anyone to sell the software;
+this license deliberately does not.
+
+---
+
+## License text
+
+### 1. Definitions
+
+- **"Software"** means the source code, documentation, and other materials
+  distributed under this license, including Akari applications such as
+  Akari: Nightlog and related Akari Moonlight Studio projects, in each case
+  where this license is included.
+- **"Licensor"** means Karlo Salcedo, doing business as / operating as
+  Akari Moonlight Studio.
+- **"You"** means any person or organization exercising rights under this
+  license.
+- **"Noncommercial"** means not primarily intended for or directed toward
+  commercial advantage or monetary compensation. Personal use, hobby use,
+  education, research, and use by nonprofit organizations for their own
+  internal, non-revenue-generating purposes are noncommercial. Selling,
+  renting, sublicensing for a fee, offering as a paid service, or bundling
+  into a paid product is commercial.
+- **"Modifications"** means changes to, or derivative works based on, the
+  Software.
+
+### 2. Grant of rights
+
+Subject to the terms of this license, the Licensor grants You a worldwide,
+royalty-free, non-exclusive license to:
+
+a. use, run, and copy the Software for personal and other noncommercial
+   purposes;
+b. view and study the source code;
+c. modify the Software for noncommercial purposes; and
+d. share copies of the Software and of your Modifications, noncommercially,
+   provided you comply with Section 4 (credit and notices).
+
+### 3. Commercial use reserved to the Licensor
+
+a. **Only the Licensor may sell the Software or distribute it
+   commercially.** Without the Licensor's prior written permission, You may
+   not:
+   - sell, rent, lease, or charge any fee for the Software or any
+     Modifications;
+   - distribute the Software or Modifications as part of, or in connection
+     with, a paid product or paid service;
+   - offer the Software or Modifications as a hosted or subscription
+     service for a fee; or
+   - use the Software or Modifications in a commercial product or business
+     offering.
+b. If You want a commercial license, contact the Licensor at
+   akari.moonlight.apps@outlook.com.
+c. Nothing in this license limits the Licensor's right to sell, license,
+   or commercially distribute the Software on any terms, including under
+   different licenses.
+
+### 4. Credit and notices
+
+When You share the Software or Modifications, You must:
+
+a. keep this license and all copyright notices intact;
+b. give clear credit to "Karlo Salcedo / Akari Moonlight Studio" as the
+   original creator;
+c. clearly mark that you changed the Software, if you did; and
+d. not imply that the Licensor endorses you or your Modifications.
+
+### 5. No trademark rights
+
+This license grants no rights to the Licensor's names, logos, or branding,
+including "Akari," "Akari Moonlight Studio," and individual app names and
+logos. You may not use them to name, brand, or promote your copies or
+Modifications in a way that suggests they are official Akari products.
+Factual references (for example, "based on Akari: Nightlog by Karlo
+Salcedo") are allowed.
+
+### 6. Contributions
+
+If You submit contributions (code, documentation, designs, or other
+materials) to the Licensor for inclusion in the Software, You grant the
+Licensor a worldwide, royalty-free, perpetual, irrevocable license to use,
+modify, distribute, sublicense, and commercially distribute your
+contributions as part of the Software, with credit where practical. You
+keep ownership of your contributions.
+
+### 7. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NONINFRINGEMENT.
+
+### 8. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR IS NOT LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE,
+WHETHER IN CONTRACT, TORT, OR OTHERWISE.
+
+### 9. Termination
+
+Your rights under this license end automatically if you breach its terms,
+including the commercial-use restriction in Section 3. Sections 5–8 survive
+termination.
+
+### 10. Other
+
+a. If any part of this license is held unenforceable, the rest remains in
+   effect.
+b. This license is the entire agreement between You and the Licensor
+   regarding the Software, unless a separate written agreement says
+   otherwise.
+
