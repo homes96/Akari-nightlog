@@ -33,7 +33,7 @@ To set it up, open the Sync tab and enter your server address and a private toke
 2. Download the `server` folder from this repo.
 3. Open a terminal in that folder and run `node server.js`.
 4. On first run, the server creates `config.json` and prints an owner token and an AI token once — save them privately.
-5. In Nightlog, open the Sync tab, enter the server address `http://127.0.0.1:8787` and the owner token, click **Save settings**, then **Sync now**.
+5. In Nightlog, open the Sync tab, enter the server address `http://<your-server-address>:8787` and the owner token, click **Save settings**, then **Sync now**.
 6. Keep the server running on a computer you control. For a second computer, use your LAN address or Tailscale/VPN. Never expose the server directly to the public internet.
 7. The AI token is separate: give it only to an assistant you trust. Journal access is off by default. To revoke it, change `aiToken` in `config.json` and restart the server.
 

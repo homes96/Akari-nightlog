@@ -4,7 +4,7 @@
    Tasks + calendar allowed. Journal is denied by the server by default.
 
    Usage (PowerShell):
-     $env:NIGHTLOG_SERVER = "http://127.0.0.1:8787"
+     $env:NIGHTLOG_SERVER = "http://<your-server-address>:8787"
      $env:NIGHTLOG_AI_TOKEN = "<AI token from the server's first run>"
      node ai-client.js tasks list
      node ai-client.js tasks add "Japanese study" 2026-12-14 goals high
@@ -13,7 +13,7 @@
      node ai-client.js journal list        (403 unless journal access is enabled)
 
    Usage (macOS/Linux):
-     export NIGHTLOG_SERVER=http://127.0.0.1:8787
+     export NIGHTLOG_SERVER=http://<your-server-address>:8787
      export NIGHTLOG_AI_TOKEN=<AI token from the server's first run> */
 const base = (process.env.NIGHTLOG_SERVER || 'http://127.0.0.1:8787').replace(/\/$/, '');
 const token = process.env.NIGHTLOG_AI_TOKEN;
